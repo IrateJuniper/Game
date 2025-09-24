@@ -1,0 +1,4 @@
+# Hashes of file build rules.
+36d1493327e68392900dd8c69e8064e4 Basics_autogen/timestamp
+b121ce5574eaca5aa0046c5c14c5ca08 CMakeFiles/Basics_autogen
+b121ce5574eaca5aa0046c5c14c5ca08 CMakeFiles/Basics_autogen_timestamp_deps

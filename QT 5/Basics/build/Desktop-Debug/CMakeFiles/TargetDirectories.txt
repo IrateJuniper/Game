@@ -1,0 +1,9 @@
+/home/sundarstem/Documents/Robotics&AI/QT 5/Basics/build/Desktop-Debug/CMakeFiles/Basics.dir
+/home/sundarstem/Documents/Robotics&AI/QT 5/Basics/build/Desktop-Debug/CMakeFiles/edit_cache.dir
+/home/sundarstem/Documents/Robotics&AI/QT 5/Basics/build/Desktop-Debug/CMakeFiles/rebuild_cache.dir
+/home/sundarstem/Documents/Robotics&AI/QT 5/Basics/build/Desktop-Debug/CMakeFiles/list_install_components.dir
+/home/sundarstem/Documents/Robotics&AI/QT 5/Basics/build/Desktop-Debug/CMakeFiles/install.dir
+/home/sundarstem/Documents/Robotics&AI/QT 5/Basics/build/Desktop-Debug/CMakeFiles/install/local.dir
+/home/sundarstem/Documents/Robotics&AI/QT 5/Basics/build/Desktop-Debug/CMakeFiles/install/strip.dir
+/home/sundarstem/Documents/Robotics&AI/QT 5/Basics/build/Desktop-Debug/CMakeFiles/Basics_autogen_timestamp_deps.dir
+/home/sundarstem/Documents/Robotics&AI/QT 5/Basics/build/Desktop-Debug/CMakeFiles/Basics_autogen.dir

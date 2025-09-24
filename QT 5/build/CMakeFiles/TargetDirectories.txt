@@ -1,0 +1,3 @@
+/home/sundarstem/Documents/Robotics&AI/QT 5/build/CMakeFiles/QT_Practice.dir
+/home/sundarstem/Documents/Robotics&AI/QT 5/build/CMakeFiles/edit_cache.dir
+/home/sundarstem/Documents/Robotics&AI/QT 5/build/CMakeFiles/rebuild_cache.dir

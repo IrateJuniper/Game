@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-1e646c263047798965b6.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.5"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "Basics",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "Basics::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Basics-Debug-62f04df34d0c95ed53a8.json",
+					"name" : "Basics",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Basics_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Basics_autogen-Debug-feffbbb1e2a5e094faa4.json",
+					"name" : "Basics_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Basics_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Basics_autogen_timestamp_deps-Debug-b7b262527622b245fcff.json",
+					"name" : "Basics_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/sundarstem/Documents/Robotics&AI/QT 5/Basics/build/Desktop-Debug",
+		"source" : "/home/sundarstem/Documents/Robotics&AI/QT 5/Basics"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}
